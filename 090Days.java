@@ -25,4 +25,3 @@ System.out.print("Masukkan nama: ");
 
 }
 
-Tulis ulang ai
